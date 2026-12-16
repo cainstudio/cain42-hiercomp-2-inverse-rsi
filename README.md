@@ -1,7 +1,7 @@
 # CAIN-42 HIERCOMP-2: Autonomous Inverse-Guided Bidirectional Discovery & Causal Library Disentanglement
 
 **Mandatory Scientific Status:**  
-`AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent external replications: 0`
+`AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED` · Internal study. External verification of CAIN-42: [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (signed paid offline review, 165 checks across 100 repositories) · [Darla Brown](https://zenodo.org/records/25246277) (signed reproduction of the frozen KSR-81R engine; run output not public yet)
 
 ## Headline Result (20 Fresh Confirmatory Seeds `201..220`, `74,880` Held-Out Evaluations)
 - **Preregistered Primary Hypotheses:** **`3/10` SUPPORTED (`H4`, `H5`, `H6`); `7/10` NOT SUPPORTED (`H1`–`H3`, `H7`–`H10`)** under fail-closed Holm-Bonferroni (`p < 0.05`), family-clustered bootstrap 95% CI `> 0`, SESOI, and strict full-ledger ops/CPU caps.
